@@ -1,0 +1,31 @@
+1;1;B1-101;Aula 101;Aula;8;6;0;0;35;3
+2;1;B1-102;Aula 102;Aula;8;6;8.5;0;35;3
+3;1;B1-103;Aula 103;Aula;8;6;17;0;35;3
+4;1;B1-104;Aula 104;Aula;8;6;25.5;0;35;3
+5;1;B1-105;Aula 105;Aula;8;6;34;0;35;3
+6;1;B1-106;Aula 106;Aula;8;6;42.5;0;35;3
+7;1;B1-107;Aula 107;Aula;8;6;0;9;35;3
+8;1;B1-108;Aula 108;Aula;8;6;8.5;9;35;3
+9;1;B1-OF1;Oficina 1;Oficina;4;4;17;9;3;2.7
+10;1;B1-OF2;Oficina 2;Oficina;4;4;21.5;9;3;2.7
+11;1;B1-OF3;Oficina 3;Oficina;4;4;26;9;3;2.7
+12;2;B1-BIB;Biblioteca;Biblioteca;20;12;0;0;60;4
+13;2;B1-201;Aula 201;Aula;8;6;20.5;0;35;3
+14;2;B1-202;Aula 202;Aula;8;6;0;15;35;3
+15;3;B1-301;Aula 301;Aula;8;6;0;0;35;3
+16;3;B1-302;Aula 302;Aula;8;6;8.5;0;35;3
+17;3;B1-303;Aula 303;Aula;8;6;17;0;35;3
+18;3;B1-304;Aula 304;Aula;8;6;0;9;35;3
+19;3;B1-305;Aula 305;Aula;8;6;8.5;9;35;3
+20;3;B1-306;Aula 306;Aula;8;6;17;9;35;3
+21;4;B2-OF1;Oficina 1;Oficina;4;4;0;0;3;2.7
+22;4;B2-OF2;Oficina 2;Oficina;4;4;4.5;0;3;2.7
+23;4;B2-OF3;Oficina 3;Oficina;4;4;0;7;3;2.7
+24;4;B2-SG;Salón de grados;SalonGrados;18;12;4.5;7;150;5
+25;5;B2-201;Aula amplia 201;AulaAmplia;10;8;0;0;50;3
+26;5;B2-202;Aula amplia 202;AulaAmplia;10;8;10.5;0;50;3
+27;5;B2-203;Aula amplia 203;AulaAmplia;10;8;0;11;50;3
+28;5;B2-204;Aula amplia 204;AulaAmplia;10;8;10.5;11;50;3
+29;6;AC-CAF1;Cafetería 1;Cafeteria;12;8;0;0;60;3
+30;6;AC-CAF2;Cafetería 2;Cafeteria;12;8;12.5;0;60;3
+31;6;AC-GIM;Gimnasio;Gimnasio;15;10;0;11;25;6
